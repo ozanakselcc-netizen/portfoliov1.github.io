@@ -1,0 +1,494 @@
+body {
+    padding-top: 180px;
+    position: relative;
+    display: flex;
+    flex-flow: column nowrap;
+}
+body > main {
+    gap: 20px;
+    display: flex;
+    flex-flow: column nowrap;
+}
+body > footer {
+    margin-top: 20px;
+}
+
+section {
+    display: flex;
+    min-height: 200px;
+    margin-left: 100px;
+    margin-right: 100px;
+    justify-content: center;
+    gap: 20px;
+}
+
+.important {
+    color: rgb(27, 2, 169);
+    font-weight: bold;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(57, 122, 100);
+}
+
+body {
+    background-color: bisque;
+}
+nav {
+    position: fixed;
+    z-index: 1;
+    font-size: 100%;
+    top: 0;
+    width: max-content;
+    left: 50%;
+    transform: translateX(-50%);
+}
+nav div:last-child {
+    background-color: aliceblue;
+    padding: 0.6em 0.2em 0.6em 0.2em;
+    border: 2px solid darkblue;
+    box-shadow: 3px 4px 5px gray;
+
+}
+nav ul {
+    display: flex;
+    flex-flow: row nowrap;
+    box-sizing: border-box;
+    justify-content: space-around;
+    border: 2px solid darkblue;
+    border-radius: 5em;
+    padding: 0;
+    margin: 0;
+    height: 5em;
+    width: max-content;
+}
+nav ul li {
+    flex: 1 1 auto;
+    display: flex;
+    list-style-type: none;
+}
+nav a {
+    text-align: center;
+    box-sizing: border-box;
+    border-style: solid;
+    border-width: 0 1px 0 1px;
+    flex: 1 1 auto;
+    padding: 1em 1.25em 1em 1.25em;
+    border-color: orchid;
+    text-decoration: none;
+    color: #600060;
+    background: radial-gradient(aliceblue, rgb(241, 171, 235));
+}
+nav a:hover {
+    color: #a020a0;
+    background: radial-gradient(#ffffff, rgb(241, 201, 255));
+    border-color: palevioletred;
+}
+nav a:active {
+    color:aqua;
+    background-color: brown;
+}
+nav li:first-child a {
+    border-top-left-radius: 5em;
+    border-bottom-left-radius: 5em;
+    border-left-width: 0;
+}
+nav li:last-child a {
+    border-top-right-radius: 5em;
+    border-bottom-right-radius: 5em;
+    border-right-width: 0;
+}
+/*
+@media (min-width: 1144px){
+    nav ul {
+        flex-flow: row nowrap;
+    }
+    nav a {
+        border-width: 2px 0 2px 0;
+    }
+    nav li:first-child a {
+        border-top-right-radius: 0;
+        border-bottom-left-radius: 5em;
+        border-top-left-radius: 5em;
+        border-width: 2px 0 2px 2px;
+    }
+    nav li:last-child a {
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 5em;
+        border-top-right-radius: 5em;
+        border-width: 2px 2px 2px 0;
+    }
+}
+*/
+
+
+#Accueil, #Moi, #Compétences, #Parcours, #Projets, #CV, #Contact {
+    position: relative;
+}
+
+#AccueilH, #MoiH, #CompétencesH, #ParcoursH, #ProjetsH, #CVH, #ContactH {
+    top: -190px;
+    position: absolute;
+}
+
+
+#test {
+    margin-top: 20px;
+    width: auto;
+    height: 50px;
+    background: linear-gradient(to top, aliceblue, rgb(197, 236, 253));
+    clip-path: polygon(100px 0, calc(100% - 100px) 0, 100% 100%, 0 100%);
+    border-top: 1px solid black;
+}
+
+#test h1 { /*ICI DES TRUCS A FAIRE*/
+    margin: 0;
+    text-align: center;
+    color: #600060;
+}
+
+
+#h {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 12px;
+}
+
+#Moi, #Accueil, #Parcours {
+    background-color: aliceblue;
+    display: flex;
+    flex-flow: column nowrap;
+    border: 1px solid red;
+    height: fit-content;
+    padding: 15px 8px 15px 8px;
+    border-radius: 1em;
+}
+
+#Moi, #Parcours {
+    align-self: flex-end;
+    width: 75%;
+    transform: skewX(3deg);
+}
+
+#Accueil {
+    align-self: flex-start;
+    width: 75%;
+    transform: skewX(-3deg);
+}
+#Accueil p, #Moi p {
+    font-size: 14px;
+    padding: 0 5px 0 5px;
+    margin: 0;
+}
+#Accueil h2, #Moi h2 {
+    align-self: center;
+    margin: 0;
+}
+
+#Parcours {
+    align-items: center;
+}
+#Parcours * {
+    margin: 0;
+    border-radius: 1em;
+}
+#Parcours ol {
+    background-color: #CCCCCC;
+    list-style-type: none;
+    height: 150px;
+    width: 500px;
+    padding: 25px;
+    display: flex;
+    text-align: center;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+}
+#Parcours li {
+    background-color: #bbbbbb;
+    padding: 10px;
+    border: 1px solid #662266;
+}
+#Parcours li p {
+    background-color: #aaaaaa;
+    border: 1px solid #222222;
+    height: 50px;
+    width: 120px;
+}
+#Parcours div {
+    text-align: center;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: rgb(253, 253, 175);
+    height: 80px;
+    width: 550px;
+}
+#Parcours div p {
+    background-color: #ffe279;
+    height: 45px;
+    width: 100px;
+    padding: 5px;
+}
+
+#m {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 12px;
+}
+#Compétences {
+    background-color: #f0e0ef;
+    display: flex;
+    flex-flow: row wrap;
+    border: 1px solid #d82058;
+    height: fit-content;
+    border-radius: 1em;
+    padding: 15px 0 15px 0;
+    gap: 10px;
+    width: 75%;
+    align-self: center;
+    transform: skew(1deg);
+}
+#Compétences div {
+    background-color: #aaaaaa;
+    margin: 5px;
+    border-radius: 1em;
+    border: 1px solid blueviolet;
+    padding: 5px;
+    width: 250px;
+    display: flex;
+    flex-flow: row wrap;
+    gap: 10px;
+}
+#Compétences p {
+    background-color: azure;
+    height: fit-content;
+    border: 1px solid saddlebrown;
+    border-radius: 1em;
+    padding: 0.2em 0.4em 0.2em 0.4em;
+    margin: 0;
+}
+#Compétences h3 {
+    text-align: center;
+    width: max-content;
+    flex-basis: 100%;
+    margin: 0;
+    padding: 0;
+}
+#Compétences h2 {
+    text-align: center;
+    width: 100%;
+    margin: 0px;
+}
+#Compétences p:hover {
+    background-color: #ffe279;
+}
+#m:has([data-skill="java"]:hover) .projet-c[data-skills~="java"],
+#m:has([data-skill="html5"]:hover) .projet-c[data-skills~="html5"],
+#m:has([data-skill="css3"]:hover) .projet-c[data-skills~="css3"],
+#m:has([data-skill="mcf"]:hover) .projet-c[data-skills~="mcf"],
+#m:has([data-skill="json"]:hover) .projet-c[data-skills~="json"],
+#m:has([data-skill="php"]:hover) .projet-c[data-skills~="php"] {
+    background-color: #ffe279;
+}
+
+
+
+#Projets {
+    display: flex;
+    flex-flow: row wrap;
+}
+.projet-c {
+    display: flex;
+    width: 300px;
+    flex-direction: column;
+    background: #ffd2b9;
+    border: 1px solid olive;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    transition: transform 0.2s ease;
+}
+.projet-c:hover {
+    transform: translateY(-4px);
+}
+.header-c {
+    text-align: center;
+    h2 {
+        margin: 0;
+        font-size: 1.4rem;
+    }
+}
+.fig-c {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 15px;
+    img {
+        max-width: 100%;
+        max-height: 220px;
+        object-fit: cover;
+        border-radius: 6px;
+    }
+}
+.art-c {
+    height: fit-content;
+    width: 100%;
+    margin-bottom: 10px;
+    p {
+        margin: 0;
+        text-align: justify;
+        line-height: 1.5;
+    }
+}
+.footer-c {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    border-top: 1px solid #c0c0c0;
+    padding-top: 15px;
+    .imag-c {
+        display: flex;
+        justify-content: space-evenly;
+        flex-wrap: wrap;
+        align-items: center;
+    }
+}
+.comp-logo {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    border: 2px solid salmon;
+    background: radial-gradient(aliceblue, rgb(241, 171, 235));
+    padding: 5px;
+}
+.liens-c {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+}
+.savoirplus, .code-c {
+    text-decoration: none;
+    padding: 8px 14px;
+    border-radius: 5px;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+.savoirplus:hover, .code-c:hover {
+    opacity: 0.85;
+}
+.savoirplus {
+    background-color:  #2563eb;
+    color: #ffffff;
+}
+.code-c {
+    background-color: #1f2937;
+    color: #ffffff;
+}
+
+
+
+#b, #b > section:last-child {
+    display: flex;
+    flex-flow: column nowrap;
+}
+#b > section:last-child h2 {
+    align-self: center;
+    padding: 0;
+    text-align: center;
+    padding: 5px 30px 5px 30px;
+    background-color: rgb(158, 240, 213);
+    border-radius: 5em;
+}
+form {
+    display: flex;
+    flex-flow: column nowrap;
+    gap: 12px;
+}
+
+form div {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    
+}
+
+form div label {
+    background-color: #ffe279;
+    width: fit-content;
+    text-align: center;
+    width: 200px;
+    box-sizing: border-box;
+    padding: 5px 0 5px 0;
+    border: 1px solid black;
+}
+form div input {
+    border-width: 3px;
+    text-align: center;
+    border-color: #600060;
+}
+form #comple label {
+    align-self: center;
+    width: 500px;
+}
+form #comple {
+    flex-flow: column nowrap;
+    gap: 12px;
+}
+form #comple textarea {
+    height: 46px;
+    font-size: 16px;
+}
+#Contact {
+    background-color: aliceblue;
+    border: 1px tomato solid;
+    width: 731px;
+    padding: 0 10px 10px 10px;
+    align-self: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.gridd {
+    display: grid;
+    grid-template: 20% 20% 1fr / 40% 30% 1fr 2fr;
+    background-color: yellowgreen;
+    border: 3px solid black;
+}
+
+div#gridd p:first {
+    color: red;
+    grid-row: 1 / 3;
+    grid-column: 2 / 4;
+}
+/*
+h1 {
+    display: flex;
+    justify-content: center;
+    background-color: rgb(240,240,240);
+    width: 20%;
+    color: rgb(40,40,240);
+    font-size: 24px;
+    border: 3px, 5px, 3px, 2px;
+    border-color: black;
+    border-width: 1px;
+    border-radius: 3px;
+    border-style: solid;
+}
+h1:hover {
+    color:rgb(120,40,160);
+    background-color: rgb(230,210,250);
+}
+*/
